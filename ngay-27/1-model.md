@@ -4,14 +4,14 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Cá nhân tải Keeply và tự thanh toán gói 99.000đ/tháng; không có doanh nghiệp hoặc nền tảng trung gian ký séc.
+- Ai dùng: Chính người đăng ký dùng app hằng tuần để ghi và xem lại biên bản họp.
+- Chạm người dùng cuối: Không có trung gian vì người dùng cuối tự cài app, tạo tài khoản và thanh toán trực tiếp.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Keeply là B2C vì cá nhân tự trả tiền gói 99.000đ/tháng, chính người trả tiền mở app hằng tuần và Keeply chạm trực tiếp người dùng cuối mà không qua bên trung gian.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
@@ -23,9 +23,11 @@ Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Đăng ký mới | Đo được hôm nay | Khối 2: 12.000 người đăng ký trong tháng đầu |
+| Kích hoạt tuần đầu | Đo được hôm nay | Khối 2: 4.080 người ghi xong ít nhất một biên bản trong ngày đầu |
+| Tỷ lệ dùng thử → trả tiền | Đo được hôm nay | Khối 2: tỷ lệ chuyển đổi 5,1% |
+| Retention theo tuần | Đo được hôm nay | Khối 2: bảng phần trăm đợt còn dùng trong W0–W7 |
+| Người trả tiền cuối tháng | Đo được hôm nay | Khối 2: 610 người trả tiền |
+| CAC cho người trả tiền | Đo được hôm nay | Khối 1: 420.000đ cho mỗi người trả tiền |
+| Chi phí AI cho người trả tiền | Đo được hôm nay | Khối 1: trung bình 28.000đ/tháng; người dùng nặng 85.000đ/tháng |
+| LTV thực tế | Chưa đo được, làm được trong 2 tuần | Cần ghép dữ liệu thanh toán theo đợt, doanh thu trừ hoàn tiền và chi phí AI; theo dõi ít nhất 2 chu kỳ thanh toán |

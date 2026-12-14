@@ -15,12 +15,14 @@
 
 ### L3
 
+- 420000 / 71000 ≈ 5.9
 - Lãi gộp trung bình mỗi người trả tiền = 99.000đ − 28.000đ = 71.000đ/tháng
 - Hoàn vốn CAC mục tiêu = 420.000đ ÷ 71.000đ ≈5,9 tháng
 - 35% retention tuần 4 được đặt làm ngưỡng bảo vệ đường giữ chân có khả năng hoàn vốn CAC trong 6 tháng
 
 ### O2
 
+- 42000 / 99000 ≈ 0.424
 - Giá gói = 99.000đ/tháng
 - Chi phí AI trung bình gốc = 28.000đ/tháng
 - 28.000đ ÷ 99.000đ ≈28,3% doanh thu gói
@@ -29,6 +31,7 @@
 
 ### G1
 
+- 60000000 / 99000 ≈ 606
 - Doanh thu gói = 99.000đ × số người trả tiền
 - Mốc xanh = 60.000.000đ ÷ 99.000đ ≈606 người
 - Vàng = 50.000.000đ ÷ 99.000đ ≈505 người
