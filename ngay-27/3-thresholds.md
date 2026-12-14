@@ -40,3 +40,33 @@
 - Để đạt hoàn vốn CAC ≤6 tháng: 420.000đ ÷ 71.000đ ≈5,9 tháng
 - Để đạt LTV/CAC ≥3: 71.000đ × số tháng ở lại ÷ 420.000đ ≥3
 - Số tháng ở lại tối thiểu = 420.000đ × 3 ÷ 71.000đ ≈17,75 tháng
+
+## Phép tính TỰ TÍNH
+
+### L3
+
+- Lãi gộp trung bình mỗi người trả tiền = 99.000đ − 28.000đ = 71.000đ/tháng
+- Hoàn vốn CAC mục tiêu = 420.000đ ÷ 71.000đ ≈5,9 tháng
+- 35% retention tuần 4 được đặt làm ngưỡng bảo vệ đường giữ chân có khả năng hoàn vốn CAC trong 6 tháng
+
+### O2
+
+- Giá gói = 99.000đ/tháng
+- Chi phí AI trung bình gốc = 28.000đ/tháng
+- 28.000đ ÷ 99.000đ ≈28,3% doanh thu gói
+- Mức đỏ 42.000đ/tháng tương đương 42,4% doanh thu gói
+- Chi phí người dùng nặng có thể đến 85.000đ/tháng; >42.000đ/tháng là cảnh báo cần chặn phình chi phí
+
+### G1
+
+- Doanh thu gói = 99.000đ × số người trả tiền
+- Mốc xanh = 60.000.000đ ÷ 99.000đ ≈606 người
+- Vàng = 50.000.000đ ÷ 99.000đ ≈505 người
+- Đỏ <505 người trả tiền thì doanh thu định kỳ thấp hơn cửa vàng
+
+### G2
+
+- Lãi gộp mỗi tháng = 99.000đ − 28.000đ = 71.000đ
+- Để đạt hoàn vốn CAC ≤6 tháng: 420.000đ ÷ 71.000đ ≈5,9 tháng
+- Để đạt LTV/CAC ≥3: 71.000đ × số tháng ở lại ÷ 420.000đ ≥3
+- Số tháng ở lại tối thiểu = 420.000đ × 3 ÷ 71.000đ ≈17,75 tháng
